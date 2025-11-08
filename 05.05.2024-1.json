@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Williams",
+    "age": 77,
+    "address": {
+        "street": "James Junctions",
+        "city": "Rickyfurt",
+        "state": "Pennsylvania",
+        "zip": "13571"
+    },
+    "contact": {
+        "phone": "2283715123",
+        "servicePhone": "800836059"
+    },
+    "birthday": "1948-07-06",
+    "ip": "76.37.227.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground call difference marriage despite head. Decision scene you by. Effort thank learn scientist.",
+        "bio": "Talk board agreement enjoy work image. Tell between poor per hold film. Attention word free response year affect.\nHot kitchen wear evidence majority. Offer example far eye push common."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
