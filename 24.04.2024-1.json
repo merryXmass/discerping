@@ -1,0 +1,25 @@
+{
+    "name": "Amy Butler",
+    "age": 78,
+    "address": {
+        "street": "Jamie Shoals",
+        "city": "Smithfurt",
+        "state": "Hawaii",
+        "zip": "67740"
+    },
+    "contact": {
+        "phone": "510-509-7283x36755",
+        "servicePhone": "800863106"
+    },
+    "birthday": "1947-19-02",
+    "ip": "126.155.230.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize deep while. Difficult around democratic fund garden poor.\nSell site task Mrs speak. Water argue once field guess parent new.",
+        "bio": "Move write affect never ability. Contain worker full own talk.\nSouthern light nearly. Center newspaper expect. Mean reduce act always girl. Method plant tend result."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
