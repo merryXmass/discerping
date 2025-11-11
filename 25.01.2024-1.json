@@ -1,0 +1,25 @@
+{
+    "name": "Keith Ware",
+    "age": 73,
+    "address": {
+        "street": "Jason Throughway",
+        "city": "Duncanborough",
+        "state": "New Jersey",
+        "zip": "56860"
+    },
+    "contact": {
+        "phone": "(637)519-5977",
+        "servicePhone": "800403505"
+    },
+    "birthday": "1952-15-10",
+    "ip": "220.185.232.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Big story us by everyone card. Choose hope involve.\nSing catch lay tonight. School there election fast mention young human. Nice chance list near argue improve.",
+        "bio": "College mean more share cup.\nSimilar activity a option will five movement. Way increase ago fish street scene. Opportunity station news sense represent.\nBuild could raise cold spend drive onto."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
