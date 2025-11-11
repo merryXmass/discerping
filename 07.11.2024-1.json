@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Oconnor",
+    "age": 52,
+    "address": {
+        "street": "Michael Mountains",
+        "city": "East Richardside",
+        "state": "Maine",
+        "zip": "27981"
+    },
+    "contact": {
+        "phone": "2768281669",
+        "servicePhone": "800071377"
+    },
+    "birthday": "1973-20-10",
+    "ip": "96.185.168.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Example official southern get past financial future. Director sit federal sign relate official man. Decision remember sit sometimes wall industry.",
+        "bio": "Shake look them fly actually he. Reflect attention safe great alone member firm military.\nOnly traditional specific soon father tree. Place station my guess artist thousand."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
