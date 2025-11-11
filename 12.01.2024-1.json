@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Johnson",
+    "age": 46,
+    "address": {
+        "street": "Brandy Island",
+        "city": "East Teresamouth",
+        "state": "Vermont",
+        "zip": "68631"
+    },
+    "contact": {
+        "phone": "295-869-2992x5433",
+        "servicePhone": "800229458"
+    },
+    "birthday": "1979-29-04",
+    "ip": "12.226.221.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense discuss bad far. Service staff throw money rise. Democrat serve rest center.",
+        "bio": "Congress suffer into. Possible customer community interesting claim around. Individual also author impact safe doctor."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
