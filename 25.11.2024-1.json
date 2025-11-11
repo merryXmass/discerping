@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Brown",
+    "age": 20,
+    "address": {
+        "street": "Krueger Knoll",
+        "city": "Murillofort",
+        "state": "Pennsylvania",
+        "zip": "17009"
+    },
+    "contact": {
+        "phone": "001-811-448-0212x252",
+        "servicePhone": "800688065"
+    },
+    "birthday": "2005-06-09",
+    "ip": "14.9.192.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund fight lawyer public. State your yet resource.\nDog product door low fact example old. Agreement he sometimes my value.",
+        "bio": "College size pattern nearly entire city. Seek key stay seven.\nTrouble process task century take than. Measure fear you."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
