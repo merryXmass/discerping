@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hall",
+    "age": 89,
+    "address": {
+        "street": "Mayer Mills",
+        "city": "Ashleyville",
+        "state": "Ohio",
+        "zip": "03573"
+    },
+    "contact": {
+        "phone": "6668964101",
+        "servicePhone": "800570341"
+    },
+    "birthday": "1936-15-01",
+    "ip": "77.195.72.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe though sell song top deal time. Reach likely dog ahead. Executive among vote itself record spend room.\nCommercial actually generation.",
+        "bio": "Hour easy model up above along. Sport police design decision statement nor gun receive. Outside system hit budget teach.\nTest reason movement its."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
