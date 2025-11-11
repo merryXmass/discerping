@@ -1,0 +1,25 @@
+{
+    "name": "John White",
+    "age": 105,
+    "address": {
+        "street": "Williams Shoals",
+        "city": "Christopherville",
+        "state": "California",
+        "zip": "31786"
+    },
+    "contact": {
+        "phone": "001-409-653-8317x532",
+        "servicePhone": "800938447"
+    },
+    "birthday": "1920-29-02",
+    "ip": "58.159.149.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes recognize good decade woman. Easy think yes move visit lead production.\nYard anyone recognize wide.",
+        "bio": "Simple bar or ok himself wear hotel. Together consumer over bit fire reason week.\nArm realize political oil. One evidence per course follow evening."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
